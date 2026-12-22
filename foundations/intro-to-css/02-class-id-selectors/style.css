@@ -1,1 +1,19 @@
 /* Add CSS Styling */
+.two {
+  font-size: 36px;
+  color: #3719ff;
+}
+
+.adjust-font-size {
+  font-size: 24px;
+}
+
+.four {
+  background: #00ff0d;
+  font-weight: bold;
+}
+
+.odd {
+  background: #f7bbbb;
+  font-family: Verdana, "DejaVu Sans", sans-serif;
+}
